@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Make one image link that shows a random image on each request.">
+    <title>Rotate Img — one link, a little variety</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Rotate Img home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M25 12a10 10 0 0 0-17-3M7 20a10 10 0 0 0 17 3M7 5v5h5m13 17v-5h-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span> rotate<span>img</span></a>
+      <span class="header-note">A little variety, everywhere.</span>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div class="intro-copy">
+          <h1>One link.<br><em>More than one image.</em></h1>
+          <p>Make a little collection of images, then use one link to show a random one wherever you like.</p>
+        </div>
+        <div class="illustration" aria-hidden="true">
+          <div class="image-card card-back"><span></span></div>
+          <div class="image-card card-middle"><span></span></div>
+          <div class="image-card card-front">
+            <svg viewBox="0 0 150 115" fill="none"><circle cx="105" cy="33" r="13" fill="currentColor"/><path d="M11 103 49 58l28 28 17-17 45 34H11Z" fill="currentColor"/></svg>
+          </div>
+          <div class="shuffle-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M17 3h4v4M3 17h3c5 0 7-10 12-10h3M17 21h4v-4M3 7h3c2 0 3.5 1.6 5 3.5M14 15c1.2 1.2 2.4 2 4 2h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </div>
+      </section>
+
+      <section class="workspace" aria-labelledby="create-title">
+        <div class="workspace-heading">
+          <div>
+            <h2 id="create-title">Create your image link</h2>
+            <p>Pick your images. We’ll take care of the rest.</p>
+          </div>
+          <span class="no-account">Private uploads</span>
+        </div>
+        <form action="/create" method="post" enctype="multipart/form-data">
+          <label class="upload" for="images">
+            <span class="upload-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 16V4m-4 4 4-4 4 4M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <strong>Choose images to upload</strong>
+            <span>Select 2–10 images from your device</span>
+          </label>
+          <input id="images" name="images" type="file" accept="image/png,image/jpeg,image/gif,image/webp" multiple required aria-describedby="upload-help">
+          <div class="password-field">
+            <label for="password">Upload password</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" minlength="20" required>
+          </div>
+          <div class="form-bottom">
+            <p id="upload-help">JPG, PNG, GIF or WebP · 3 MiB total<br>Images become PNGs; animations use the first frame.<br>Anyone with the link can view your images.</p>
+            <button type="submit">Create image link <span aria-hidden="true">→</span></button>
+          </div>
+        </form>
+      </section>
+      <section class="explanation" aria-labelledby="how-title">
+        <h2 id="how-title">A small link with a little surprise.</h2>
+        <p>Use your link anywhere that accepts an image URL: profiles, signatures, or a page of your own. A random image is chosen whenever the link is requested.</p>
+        <p class="fine-print">Random means the same image can appear twice in a row. Some websites cache images, so they may not change on every visit.</p>
+      </section>
+    </main>
+    <footer><span>rotateimg</span><span>Made for a little change of scenery.</span></footer>
+  </body>
+</html>
