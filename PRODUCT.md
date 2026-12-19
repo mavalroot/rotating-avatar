@@ -18,6 +18,10 @@ People who want a rotating image for an avatar, signature, or other embed.
 
 Create a single image URL that serves a randomly selected uploaded image on each request.
 
+## Brand Commitments
+
+The product is named rotating-avatar.
+
 ## Capabilities and Constraints
 
 - Upload images without creating an account.

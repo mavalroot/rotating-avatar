@@ -21,8 +21,8 @@ function escapeHtml(value) {
 
 function page(title, content, status = 200) {
   return new Response(`<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} — Rotate Img</title><link rel="stylesheet" href="/style.css"></head>
-<body><header class="site-header"><a class="brand" href="/">rotate<span>img</span></a><span class="header-note">A little variety, everywhere.</span></header>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} — rotating-avatar</title><link rel="stylesheet" href="/style.css"></head>
+<body><header class="site-header"><a class="brand" href="/">rotating<span>-avatar</span></a><span class="header-note">A little variety, everywhere.</span></header>
 <main><section class="result">${content}</section></main></body></html>`, {
     status,
     headers: {
